@@ -1,0 +1,8 @@
+jax==0.8.2
+jax-rocm7-pjrt @ https://github.com/ROCm/rocm-jax/releases/download/rocm-jax-v0.8.2/jax_rocm7_pjrt-0.8.2+rocm7.2.0-py3-none-manylinux_2_28_x86_64.whl#sha256=49f4f177969db1e7e3fef708375f001b674400b8335390fc160652d53c419d48
+jax-rocm7-plugin @ https://github.com/ROCm/rocm-jax/releases/download/rocm-jax-v0.8.2/jax_rocm7_plugin-0.8.2+rocm7.2.0-cp312-cp312-manylinux_2_28_x86_64.whl#sha256=d709d82708c2159fb005529c2b7572b14d8186670873f321dfb5d3729820476d
+jaxlib @ https://github.com/ROCm/rocm-jax/releases/download/rocm-jax-v0.8.2/jaxlib-0.8.2+rocm7-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl#sha256=6a5650414cbe8edb815a294fb918d1245c324eb91518d57024553eff2c1297ec
+ml_dtypes==0.5.4
+numpy==2.4.2
+opt_einsum==3.4.0
+scipy==1.17.0
